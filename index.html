@@ -4,52 +4,65 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <title>Jael Labs | Biomedicine and Research Computing Consultancy</title>
-    <meta name="title" content="Jael Labs | Biomedicine and Research Computing Consultancy">
-    <meta name="description" content="Jael Labs is a specialized consultancy bridging oncology drug discovery, AI/ML deep learning integration, and scalable bioinformatics pipelines.">
-    <meta name="keywords" content="bioinformatics consulting, computational biology, oncology drug discovery, AI in life sciences, Yale, cancer therapeutics, machine learning">
-    <meta name="author" content="James Elia">
+    <title>Foxhound Bio | Bio-AI Technical Due Diligence &amp; Computational Biology</title>
+    <meta name="title" content="Foxhound Bio | Bio-AI Technical Due Diligence &amp; Computational Biology">
+    <meta name="description" content="Foxhound Bio provides independent Bio-AI red-teaming, technical due diligence, statistical auditing, and production computational biology engineering for investors and life science teams.">
+    <meta name="keywords" content="bio-AI due diligence, technical due diligence, computational biology consulting, bioinformatics auditing, oncology ML, red-teaming, life sciences AI">
+    <meta name="author" content="James Elia, PhD">
+
+    <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#111215" media="(prefers-color-scheme: dark)">
     
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    
-    <link rel="canonical" href="https://jael-labs.com/">
+    <link rel="canonical" href="https://foxhound.bio/">
+
+    <!-- Editorial Serif matching the Foxhound Bio wordmark -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
 
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jael-labs.com/">
-    <meta property="og:title" content="Jael Labs | Biomedicine and Research Computing Consultancy">
-    <meta property="og:description" content="Bridging wet-lab oncology research and computational engineering. Custom bioinformatics architecture and AI/ML pipeline integration.">
+    <meta property="og:url" content="https://foxhound.bio/">
+    <meta property="og:title" content="Foxhound Bio | Bio-AI Technical Due Diligence &amp; Computational Biology">
+    <meta property="og:description" content="Independent code, data, and scientific red-teaming for life science investors and bio-AI teams.">
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://jael-labs.com/">
-    <meta property="twitter:title" content="Jael Labs | Biomedicine and Research Computing Consultancy">
-    <meta property="twitter:description" content="Bridging wet-lab oncology research and computational engineering. Custom bioinformatics architecture and AI/ML pipeline integration.">
+    <meta property="twitter:url" content="https://foxhound.bio/">
+    <meta property="twitter:title" content="Foxhound Bio | Bio-AI Technical Due Diligence &amp; Computational Biology">
+    <meta property="twitter:description" content="Independent code, data, and scientific red-teaming for life science investors and bio-AI teams.">
 
     <style>
-        /* CSS Reset & Variables */
+        /* CSS Reset & Brand Variables — Obsidian & Signal Crimson */
         :root {
-            /* Light Theme Variables */
             --bg-color: #FAFAFA;
-            --text-main: #111827;
-            --text-muted: #4B5563;
-            --accent: #EA580C; 
-            --accent-hover: #C2410C;
+            --surface: #FFFFFF;
+            --text-main: #141518;      /* Obsidian */
+            --text-muted: #52565E;
+            --accent: #C8222A;         /* Signal Crimson */
+            --accent-hover: #A61B22;
             --btn-text: #FFFFFF;
-            --border: #E5E7EB;
+            --border: #E4E5E9;
             --input-bg: #FFFFFF;
+            --font-serif: "Libre Baskerville", Georgia, "Times New Roman", serif;
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         }
 
-        /* Dark Theme Variables (Auto-detects OS preference) */
+        /* Dark Mode — Obsidian & Signal Crimson (Slides 03–04) */
         @media (prefers-color-scheme: dark) {
             :root {
-                --bg-color: #0F172A; 
-                --text-main: #F8FAFC; 
-                --text-muted: #94A3B8; 
-                --accent: #F97316; 
-                --accent-hover: #FB923C;
-                --btn-text: #0F172A; 
-                --border: #1E293B; 
-                --input-bg: #0F172A;
+                --bg-color: #111215;   /* Deep Obsidian */
+                --surface: #181A1F;
+                --text-main: #F5F5F7;
+                --text-muted: #9CA0AA;
+                --accent: #DC2F37;     /* Signal Crimson (dark-mode contrast) */
+                --accent-hover: #EE424A;
+                --btn-text: #FFFFFF;
+                --border: #262930;
+                --input-bg: #111215;
             }
         }
+
+        /* Alternate Clinical Palette (Slide 05 — swap in if preferred):
+           --bg-color: #0E1A2B; --accent: #1CA39C; --accent-hover: #25B8B0; */
 
         * {
             margin: 0;
@@ -58,10 +71,10 @@
         }
         
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: var(--font-sans);
             background-color: var(--bg-color);
             color: var(--text-main);
-            line-height: 1.6;
+            line-height: 1.65;
             -webkit-font-smoothing: antialiased;
             transition: background-color 0.3s ease, color 0.3s ease;
         }
@@ -78,7 +91,6 @@
             border-bottom: 1px solid var(--accent-hover);
         }
         
-        /* Layout Structure */
         .container {
             max-width: 800px;
             margin: 0 auto;
@@ -86,7 +98,7 @@
         }
 
         section {
-            margin-bottom: 5rem;
+            margin-bottom: 4.5rem;
             padding-bottom: 3rem;
             border-bottom: 1px solid var(--border);
             transition: border-color 0.3s ease;
@@ -96,23 +108,27 @@
             border-bottom: none;
         }
 
-        /* Header Logo Swapping */
+        /* Header Logo Lockup (Horizontal Light/Dark Swap) */
         .header-logo {
             max-width: 100%;
             height: auto;
-            max-height: 50px;
-            margin-bottom: 1.5rem;
+            max-height: 54px;
+            margin-bottom: 1.75rem;
             display: block;
         }
 
-        /* Typography */
         h1 {
+            font-family: var(--font-serif);
             font-size: 2.5rem;
             font-weight: 700;
             letter-spacing: -0.02em;
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.75rem;
         }
-        
+
+        .brand-accent {
+            color: var(--accent);
+        }
+
         .sr-only {
             position: absolute;
             width: 1px;
@@ -125,51 +141,43 @@
         }
 
         h2 {
-            font-size: 1.5rem;
-            font-weight: 600;
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-weight: 700;
             margin-bottom: 1.5rem;
             letter-spacing: -0.01em;
         }
 
         h3 {
-            font-size: 1.1rem;
+            font-size: 1.08rem;
             font-weight: 600;
-            margin-bottom: 0.25rem;
+            margin-bottom: 0.3rem;
         }
 
         p {
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             color: var(--text-muted);
-            margin-bottom: 1.5rem;
-        }
-        
-        blockquote {
-            margin: 2.5rem 0;
-            padding-left: 1.5rem;
-            border-left: 4px solid var(--accent);
-            font-size: 1.2rem;
-            font-style: italic;
-            color: var(--text-muted);
-            line-height: 1.8;
-            transition: border-color 0.3s ease, color 0.3s ease;
+            margin-bottom: 1.25rem;
         }
 
         .subtitle {
-            font-size: 1.25rem;
+            font-size: 1.2rem;
             color: var(--text-muted);
             margin-bottom: 2rem;
         }
 
-        /* Lists & Grid */
+        .subtitle strong {
+            color: var(--text-main);
+        }
+
         ul { list-style: none; }
-        li { margin-bottom: 2.5rem; }
+        li { margin-bottom: 2rem; }
         
-        /* Links & Buttons */
         .website-link {
             display: inline-block;
             font-size: 0.95rem;
             font-weight: 500;
-            margin-bottom: 0.75rem;
+            margin-bottom: 0.5rem;
             color: var(--text-muted);
             border-bottom: none;
         }
@@ -189,12 +197,13 @@
             background-color: var(--accent);
             color: var(--btn-text);
             padding: 0.75rem 1.5rem;
-            border-radius: 6px;
+            border-radius: 5px;
             font-weight: 600;
             border: none;
             cursor: pointer;
-            font-size: 1rem;
+            font-size: 0.98rem;
             font-family: inherit;
+            letter-spacing: 0.01em;
             transition: background-color 0.2s ease, transform 0.1s ease, opacity 0.2s ease;
         }
 
@@ -208,12 +217,11 @@
             cursor: not-allowed;
         }
 
-        /* Modal Structure & Design */
         .modal-overlay {
             display: none;
             position: fixed;
             top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0, 0, 0, 0.4);
+            background: rgba(17, 18, 21, 0.55);
             backdrop-filter: blur(4px);
             z-index: 1000;
             justify-content: center;
@@ -221,13 +229,13 @@
         }
 
         .modal-content {
-            background: var(--bg-color);
+            background: var(--surface);
             padding: 2.5rem;
             border-radius: 8px;
             width: 90%;
             max-width: 500px;
             border: 1px solid var(--border);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
             position: relative;
         }
 
@@ -246,14 +254,13 @@
             color: var(--accent);
         }
 
-        /* Form Elements */
         .form-group { margin-bottom: 1.25rem; }
         
         .form-group label {
             display: block;
             margin-bottom: 0.5rem;
             font-weight: 600;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
         }
         
         .form-group input, .form-group textarea {
@@ -280,12 +287,12 @@
         }
 
         .success-message h3 {
+            font-family: var(--font-serif);
             color: var(--accent);
-            font-size: 1.5rem;
+            font-size: 1.4rem;
             margin-bottom: 0.5rem;
         }
 
-        /* Footer */
         footer {
             text-align: center;
             color: var(--text-muted);
@@ -300,71 +307,63 @@
         
         <header>
             <section style="border-bottom: none; padding-bottom: 1rem;">
-                <h1>Jael Labs</h1>
-                <p class="subtitle"><strong>Biomedicine and Research Computing Consultancy</strong> specializing in oncology, drug discovery, AI/ML pipeline integration, and custom bioinformatics architecture.</p>
-                <button id="openModalBtn" class="btn">Request a Free Quote</button>
+                <!-- Uncomment once you export Slide 02 (light) & Slide 04 (dark) horizontal lockups, and add class="sr-only" to the h1 below:
+                <picture>
+                    <source srcset="/logo-horizontal-dark.svg" media="(prefers-color-scheme: dark)">
+                    <img src="/logo-horizontal-light.svg" alt="Foxhound Bio" class="header-logo">
+                </picture>
+                -->
+                <h1>Foxhound <span class="brand-accent">Bio</span></h1>
+                <p class="subtitle"><strong>Bio-AI Red-Teaming &amp; Computational Biology.</strong> Independent code, data, and statistical diligence for life science investors and biotech R&amp;D teams.</p>
+                <button id="openModalBtn" class="btn">Start an Inquiry</button>
             </section>
         </header>
 
         <section>
-            <h2>Core Capabilities</h2>
+            <h2>Core Services</h2>
             <ul>
                 <li>
-                    <h3>AI/ML & Deep Learning Integration</h3>
-                    <p>Deploying advanced machine learning workflows (large-language models, vision transformers, representation learning) to automate and optimize biological data analysis. Bridging the gap between computational biology and wet-lab experimental design.</p>
+                    <h3>Bio-AI Technical Due Diligence &amp; Red-Teaming</h3>
+                    <p>Fixed-fee 10-day audits of repositories, raw assay data, and ML validation pipelines. We identify data leakage, batch confounding, and fragile benchmarks before capital or wet-lab budgets are committed.</p>
                 </li>
                 <li>
-                    <h3>Pipeline Engineering & Bioinformatics</h3>
-                    <p>Building reproducible, scalable architecture for cloud and HPC deployment with mature software. Expertise in architecting high-throughput biological data pipelines to eliminate manual bottlenecks and increase accessibility for wet-lab scientists.</p>
+                    <h3>Statistical Auditing &amp; Reanalysis</h3>
+                    <p>Independent verification and rescue of complex multi-omics, imaging, and screening analyses—separating durable biological signal from experimental or algorithmic artifacts.</p>
                 </li>
                 <li>
-                    <h3>Drug Discovery & Target Mechanics</h3>
-                    <p>Evaluating the molecular mechanisms of disease from first principles. Specialized focus on cell biology, medicinal chemistry, and therapeutic development.</p>
+                    <h3>Production Bioinformatics &amp; ML Engineering</h3>
+                    <p>Reproducible, containerized pipelines and machine learning workflows built for cloud and HPC environments, grounded in wet-lab assay mechanics.</p>
                 </li>
             </ul>
         </section>
 
         <section>
-            <h2>Past Projects & Tooling</h2>
+            <h2>Selected Work</h2>
             <ul>
                 <li>
                     <h3>CellPyAbility: High-Throughput Dose-Response Analysis</h3>
-                    <a href="https://jlelia.net/project2" class="website-link" target="_blank" rel="noopener">View Project Page</a>
-                    <p>Programmed and open-sourced a Python package engineered to automate the analysis of high-throughput microscopy images. Reduces manual analysis time by 95% and saves >1000 person-hours annually.</p>
+                    <a href="https://jlelia.net/project2" class="website-link" target="_blank" rel="noopener">View Project</a>
+                    <p>Open-source Python package automating high-throughput microscopy analysis, cutting manual processing time by 95%.</p>
                 </li>
                 <li>
-                    <h3>crispy_snake: End-to-End CRISPR Screen Analysis</h3>
-                    <a href="https://jlelia.net/project4" class="website-link" target="_blank" rel="noopener">View Project Page</a>
-                    <p>Developed a scalable Snakemake pipeline designed for rapid end-to-end processing and reproducible analysis of next-gen sequencing (NGS) CRISPR screen datasets on high-performance computing (HPC) clusters.</p>
+                    <h3>crispy_snake: End-to-End CRISPR Screen Pipeline</h3>
+                    <a href="https://jlelia.net/project4" class="website-link" target="_blank" rel="noopener">View Project</a>
+                    <p>Reproducible Snakemake architecture for scalable NGS CRISPR screen processing on HPC clusters.</p>
                 </li>
                 <li>
-                    <h3>Evolutionary AI: Latent Space Modeling on HPC</h3>
-                    <a href="https://www.jlelia.net/project3" class="website-link" target="_blank" rel="noopener noreferrer">View Project Page</a>
-                    <p>Engineered and deployed an interactive Stable Diffusion (SDXL) pipeline on Yale's McCleary A100 GPU clusters for the <em>2025 AI at Yale Symposium</em>. By mapping biological evolutionary principles directly to a generative model's latent space, this project demonstrates advanced PyTorch deployment, complex dependency management, and seamless visualization in HPC environments.</p>
-                </li>
-                <li>
-                    <h3>Bare-Metal Infrastructure & Self-Hosting</h3>
-                    <a href="https://jlelia.net/project1" class="website-link" target="_blank" rel="noopener noreferrer">View Project Page</a>
-                    <p>Engineered a self-hosted web infrastructure from scratch using a Raspberry Pi and Nginx. Demonstrates complete end-to-end control over Linux system administration, DNS routing, secure networking, and continuous deployment outside of managed cloud environments.</p>
-                </li>
-                <li>
-                    <h3>Expert Technical Review</h3>
-                    <p>Provided scientific advisory, biological mechanism review, and manuscript auditing for major scientific publications and a #1 NYT bestselling author, ensuring accuracy and fluency in oncology and cellular biology.</p>
+                    <h3>Scientific &amp; Technical Advisory</h3>
+                    <p>Independent pipeline audits, omics reanalysis, and oncology mechanism review for biotech companies, academic labs, and #1 NYT bestselling scientific manuscripts.</p>
                 </li>
             </ul>
         </section>
 
         <section>
-            <h2>The Founder and Principal</h2>
-            <p>Jael Labs is operated by James Elia, PhD. James received his doctorate in Pathology and Molecular Medicine from Yale University and now works as a Machine Learning Scientist at Encapsulate, a biotech company.</p>
-            <p>Operating at the intersection of computer science and translational medicine, James focuses on building mechanistic intuition from first principles. His previous research elucidated the mechanism of action for novel cancer therapeutics, leading directly to a $1.3B biopharma acquisition.</p> 
-            <p>Today, his consulting leverages that rigorous scientific foundation to translate complex biological problems into clean software and precise language.</p>
-            <p>Outside the lab, James has run ultra-marathons, competed nationally for UMass Powerlifting, and won medals in BJJ and judo. He believes there is beauty in the method and brings this dedication to every endeavor.</p>
-            <blockquote>"When you're a carpenter making a beautiful chest of drawers, you're not going to use a piece of plywood on the back, even though it faces the wall and nobody will see it. You'll know it's there, so you're going to use a beautiful piece of wood on the back. For you to sleep well at night, the aesthetic, the quality, has to be carried all the way through." <br><br><em>— Steve Jobs</em></blockquote>
+            <h2>Principal</h2>
+            <p>Foxhound Bio was founded by James Elia, PhD (Yale University, Pathology &amp; Molecular Medicine). Bridging experimental oncology and production machine learning, James previously elucidated the mechanism of action for novel cancer therapeutics leading to a $1.3B biopharma acquisition and has built and audited ML systems across organoid screening, 3D microscopy, and multi-omics.</p>
         </section>
 
         <footer>
-            <p>&copy; 2026 Jael Labs LLC. All rights reserved.</p>
+            <p>&copy; 2026 Foxhound Bio LLC. All rights reserved.</p>
         </footer>
 
     </div>
@@ -374,14 +373,14 @@
             <button id="closeModalBtn" class="modal-close" aria-label="Close Modal">&times;</button>
             
             <div id="formContainer">
-                <h2 style="margin-bottom: 1rem;">Consulting Inquiry</h2>
+                <h2 style="margin-bottom: 1rem;">Start an Inquiry</h2>
                 <form id="inquiryForm">
                     <div class="form-group">
                         <label for="name">Name</label>
                         <input type="text" id="name" required>
                     </div>
                     <div class="form-group">
-                        <label for="org">Organization</label>
+                        <label for="org">Organization / Fund</label>
                         <input type="text" id="org" required>
                     </div>
                     <div class="form-group">
@@ -389,17 +388,17 @@
                         <input type="email" id="email" required>
                     </div>
                     <div class="form-group">
-                        <label for="message">Inquiry</label>
+                        <label for="message">Project or Diligence Scope</label>
                         <textarea id="message" rows="4" required></textarea>
                     </div>
                     <button type="submit" id="submitBtn" class="btn" style="width: 100%;">Submit Inquiry</button>
-                    <p id="errorMsg" style="color: #EF4444; font-size: 0.9rem; text-align: center; margin-top: 1rem; display: none;">Something went wrong. Please try again later.</p>
+                    <p id="errorMsg" style="color: var(--accent); font-size: 0.9rem; text-align: center; margin-top: 1rem; display: none;">Something went wrong. Please try again later.</p>
                 </form>
             </div>
 
             <div id="successContainer" class="success-message">
-                <h3>Message Received</h3>
-                <p>Thank you for reaching out. I will be in touch shortly.</p>
+                <h3>Inquiry Received</h3>
+                <p>Thank you for reaching out. We will be in touch shortly.</p>
                 <button id="closeSuccessBtn" class="btn" style="margin-top: 1rem;">Close</button>
             </div>
 
@@ -418,10 +417,8 @@
         const submitBtn = document.getElementById('submitBtn');
         const errorMsg = document.getElementById('errorMsg');
 
-        // CLOUDFLARE WORKER URL
         const WORKER_URL = 'https://inquiry-handler.jameselia777.workers.dev';
 
-        // Reset Modal State
         function resetModal() {
             form.reset();
             formContainer.style.display = 'block';
@@ -431,13 +428,11 @@
             submitBtn.disabled = false;
         }
 
-        // Open Modal
         openBtn.addEventListener('click', () => {
             resetModal();
             modal.style.display = 'flex';
         });
 
-        // Close Modal Handlers
         const closeModal = () => modal.style.display = 'none';
         closeBtn.addEventListener('click', closeModal);
         closeSuccessBtn.addEventListener('click', closeModal);
@@ -445,11 +440,9 @@
             if (e.target === modal) closeModal();
         });
 
-        // Handle Async Form Submission
         form.addEventListener('submit', async (e) => {
             e.preventDefault();
             
-            // UI State: Loading
             submitBtn.innerText = 'Transmitting...';
             submitBtn.disabled = true;
             errorMsg.style.display = 'none';
@@ -469,7 +462,6 @@
                 });
 
                 if (response.ok) {
-                    // UI State: Success
                     formContainer.style.display = 'none';
                     successContainer.style.display = 'block';
                 } else {
@@ -477,7 +469,6 @@
                 }
             } catch (error) {
                 console.error('Transmission Error:', error);
-                // UI State: Error
                 submitBtn.innerText = 'Submit Inquiry';
                 submitBtn.disabled = false;
                 errorMsg.style.display = 'block';
