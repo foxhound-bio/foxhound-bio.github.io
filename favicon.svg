@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -6 132 159.14">
+  <style>
+    .face { fill: #0B0B0D; }
+    @media (prefers-color-scheme: dark) {
+      .face { fill: #FFFFFF; }
+    }
+  </style>
+  <polygon points="0,0 0,61.79 36.79,41.79" fill="#1F497D"/>
+  <polygon points="100,0 100,61.79 63.21,41.79" fill="#DC2525"/>
+  <polygon class="face" points="0,65.54 24.29,113.93 38.04,80.18"/>
+  <polygon class="face" points="100,65.54 75.71,113.93 61.96,80.18"/>
+  <polygon class="face" points="27.14,117.68 72.86,117.68 50,147.14"/>
+</svg>
